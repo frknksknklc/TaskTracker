@@ -1,0 +1,29 @@
+# Proje Derleme Çıktıları
+/target/
+/build/
+
+# IDE Dosyaları
+.idea/
+*.iml
+*.iws
+*.ipr
+.vscode/
+
+# Log Dosyaları
+*.log
+
+# Ortam Değişkenleri ve Gizli Dosyalar (EN ÖNEMLİSİ!)
+.env
+application.properties.local
+application-local.properties
+application.yml.local
+
+# İşletim Sistemi Dosyaları
+.DS_Store
+Thumbs.db
+
+# Maven wrapper
+/.mvn/wrapper/maven-wrapper.jar
+
+# Docker
+docker-compose.yaml.bak
